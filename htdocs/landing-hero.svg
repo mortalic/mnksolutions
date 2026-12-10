@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-label="Three open spot tickets on a rail, an orange slice, and a ball">
+  <rect x="20" y="20" width="520" height="340" rx="28" fill="#1b3a6b"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="2" fill="none"><circle cx="280" cy="190" r="70"/><line x1="280" y1="20" x2="280" y2="360"/></g>
+  <line x1="78" y1="104" x2="78" y2="284" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="78" cy="104" r="8" fill="#ffffff"/>
+  <circle cx="78" cy="194" r="7" fill="#1b3a6b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="78" cy="284" r="7" fill="#1b3a6b" stroke="#ffffff" stroke-width="2"/>
+  <clipPath id="ch1"><path d="M113,64 H177 A9,9 0 0 0 195,64 H455 A9,9 0 0 0 464,73 V135 A9,9 0 0 0 455,144 H195 A9,9 0 0 0 177,144 H113 A9,9 0 0 0 104,135 V73 A9,9 0 0 0 113,64 Z"/></clipPath>
+  <path d="M113,64 H177 A9,9 0 0 0 195,64 H455 A9,9 0 0 0 464,73 V135 A9,9 0 0 0 455,144 H195 A9,9 0 0 0 177,144 H113 A9,9 0 0 0 104,135 V73 A9,9 0 0 0 113,64 Z" fill="#ffffff"/>
+  <rect x="104" y="64" width="82" height="80" fill="#e6ebf3" clip-path="url(#ch1)"/>
+  <path d="M113,64 H177 A9,9 0 0 0 195,64 H455 A9,9 0 0 0 464,73 V135 A9,9 0 0 0 455,144 H195 A9,9 0 0 0 177,144 H113 A9,9 0 0 0 104,135 V73 A9,9 0 0 0 113,64 Z" fill="none" stroke="#7b869c" stroke-width="1.5"/>
+  <line x1="186" y1="77" x2="186" y2="131" stroke="#7b869c" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="145.0" y="92.8" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.0" font-weight="700" fill="#525d75" text-anchor="middle" letter-spacing="1">THU</text>
+  <text x="145.0" y="120.0" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21.0" font-weight="700" fill="#152036" text-anchor="middle">7:10</text>
+  <text x="202.0" y="97.6" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17.0" font-weight="700" fill="#152036">Keeper</text>
+  <rect x="202.0" y="110.4" width="108.0" height="6.0" rx="3.0" fill="#7b869c" fill-opacity="0.45"/>
+  <rect x="390.0" y="91.0" width="58.0" height="26.0" rx="13.0" fill="#ffffff" stroke="#7b869c" stroke-width="1.5"/>
+  <text x="419.0" y="108.68" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.0" font-weight="700" fill="#152036" text-anchor="middle">Look</text>
+  <clipPath id="ch2"><path d="M113,154 H177 A9,9 0 0 0 195,154 H455 A9,9 0 0 0 464,163 V225 A9,9 0 0 0 455,234 H195 A9,9 0 0 0 177,234 H113 A9,9 0 0 0 104,225 V163 A9,9 0 0 0 113,154 Z"/></clipPath>
+  <path d="M113,154 H177 A9,9 0 0 0 195,154 H455 A9,9 0 0 0 464,163 V225 A9,9 0 0 0 455,234 H195 A9,9 0 0 0 177,234 H113 A9,9 0 0 0 104,225 V163 A9,9 0 0 0 113,154 Z" fill="#ffffff"/>
+  <rect x="104" y="154" width="82" height="80" fill="#e6ebf3" clip-path="url(#ch2)"/>
+  <path d="M113,154 H177 A9,9 0 0 0 195,154 H455 A9,9 0 0 0 464,163 V225 A9,9 0 0 0 455,234 H195 A9,9 0 0 0 177,234 H113 A9,9 0 0 0 104,225 V163 A9,9 0 0 0 113,154 Z" fill="none" stroke="#7b869c" stroke-width="1.5"/>
+  <line x1="186" y1="167" x2="186" y2="221" stroke="#7b869c" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="145.0" y="182.8" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.0" font-weight="700" fill="#525d75" text-anchor="middle" letter-spacing="1">THU</text>
+  <text x="145.0" y="210.0" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21.0" font-weight="700" fill="#152036" text-anchor="middle">9:00</text>
+  <text x="202.0" y="187.6" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17.0" font-weight="700" fill="#152036">Sub</text>
+  <rect x="202.0" y="200.4" width="108.0" height="6.0" rx="3.0" fill="#7b869c" fill-opacity="0.45"/>
+  <rect x="390.0" y="181.0" width="58.0" height="26.0" rx="13.0" fill="#ffffff" stroke="#7b869c" stroke-width="1.5"/>
+  <text x="419.0" y="198.68" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.0" font-weight="700" fill="#152036" text-anchor="middle">Look</text>
+  <clipPath id="ch3"><path d="M113,244 H177 A9,9 0 0 0 195,244 H455 A9,9 0 0 0 464,253 V315 A9,9 0 0 0 455,324 H195 A9,9 0 0 0 177,324 H113 A9,9 0 0 0 104,315 V253 A9,9 0 0 0 113,244 Z"/></clipPath>
+  <path d="M113,244 H177 A9,9 0 0 0 195,244 H455 A9,9 0 0 0 464,253 V315 A9,9 0 0 0 455,324 H195 A9,9 0 0 0 177,324 H113 A9,9 0 0 0 104,315 V253 A9,9 0 0 0 113,244 Z" fill="#ffffff"/>
+  <rect x="104" y="244" width="82" height="80" fill="#e6ebf3" clip-path="url(#ch3)"/>
+  <path d="M113,244 H177 A9,9 0 0 0 195,244 H455 A9,9 0 0 0 464,253 V315 A9,9 0 0 0 455,324 H195 A9,9 0 0 0 177,324 H113 A9,9 0 0 0 104,315 V253 A9,9 0 0 0 113,244 Z" fill="none" stroke="#7b869c" stroke-width="1.5"/>
+  <line x1="186" y1="257" x2="186" y2="311" stroke="#7b869c" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="145.0" y="272.8" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.0" font-weight="700" fill="#525d75" text-anchor="middle" letter-spacing="1">THU</text>
+  <text x="145.0" y="300.0" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21.0" font-weight="700" fill="#152036" text-anchor="middle">9:30</text>
+  <text x="202.0" y="277.6" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17.0" font-weight="700" fill="#152036">Sub</text>
+  <rect x="202.0" y="290.4" width="108.0" height="6.0" rx="3.0" fill="#7b869c" fill-opacity="0.45"/>
+  <rect x="390.0" y="271.0" width="58.0" height="26.0" rx="13.0" fill="#ffffff" stroke="#7b869c" stroke-width="1.5"/>
+  <text x="419.0" y="288.68" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.0" font-weight="700" fill="#152036" text-anchor="middle">Look</text>
+  <g transform="translate(476 62) scale(2.0)"><circle r="15" fill="#ffffff" stroke="#152036" stroke-width="1.6"/><path d="M0 -6 L5.7 -1.9 L3.5 4.9 H-3.5 L-5.7 -1.9 Z" fill="#152036"/><path d="M0 -6 V-14.5 M5.7 -1.9 L13.8 -4.5 M3.5 4.9 L8.5 11.8 M-3.5 4.9 L-8.5 11.8 M-5.7 -1.9 L-13.8 -4.5" stroke="#152036" stroke-width="1.4"/></g>
+  <g transform="translate(478 338) rotate(-12) scale(1.15) translate(-60 -32)"><path d="M8 58 A52 52 0 0 1 112 58 Z" fill="#e07b26"/><path d="M14 58 A46 46 0 0 1 106 58 Z" fill="#fdeecf"/><g fill="#f7a941"><path d="M60 56 L21 56 A39 39 0 0 1 32 28 Z"/><path d="M60 56 L36 25 A39 39 0 0 1 55 17 Z"/><path d="M60 56 L65 17 A39 39 0 0 1 84 25 Z"/><path d="M60 56 L88 28 A39 39 0 0 1 99 56 Z"/></g></g>
+  </svg>

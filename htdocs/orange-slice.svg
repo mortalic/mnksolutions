@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 62" role="img" aria-label="An orange slice">
+  <path d="M8 58 A52 52 0 0 1 112 58 Z" fill="#e07b26"/>
+  <path d="M14 58 A46 46 0 0 1 106 58 Z" fill="#fdeecf"/>
+  <g fill="#f7a941">
+    <path d="M60 56 L21 56 A39 39 0 0 1 32 28 Z"/>
+    <path d="M60 56 L36 25 A39 39 0 0 1 55 17 Z"/>
+    <path d="M60 56 L65 17 A39 39 0 0 1 84 25 Z"/>
+    <path d="M60 56 L88 28 A39 39 0 0 1 99 56 Z"/>
+  </g>
+</svg>
