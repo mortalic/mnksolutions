@@ -87,6 +87,28 @@ test('the home page links the Turf Wire Android app behind the badge', async () 
   assert.strictEqual(res.status, 200);
   assert.match(res.body, /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.turfwire"/);
   assert.match(res.body, /<img src="google-play-badge\.png" alt="Get it on Google Play"/);
+  assert.match(res.body, /Apple App Store coming soon/);
+});
+
+test('the site is about Turf Wire; Supertrainer was pulled on 2026-12-10', async () => {
+  for (const page of ['/', '/support.html', '/privacy.html', '/account-deletion.html']) {
+    const res = await get(page);
+    assert.strictEqual(res.status, 200, page);
+    assert.match(res.body, /turfwire\.app/, `${page} points at Turf Wire`);
+    assert.doesNotMatch(res.body, /open beta|testflight|Formation sync/i, `${page} still sells Supertrainer`);
+  }
+  // The home page says nothing about it at all; the policy pages keep one
+  // line for former users and their data.
+  const home = await get('/');
+  assert.doesNotMatch(home.body, /supertrainer/i);
+});
+
+test('serves the illustrations shared with turfwire.app as SVG', async () => {
+  for (const asset of ['/landing-hero.svg', '/path-manager.svg', '/path-player.svg', '/path-facility.svg', '/orange-slice.svg']) {
+    const res = await get(asset);
+    assert.strictEqual(res.status, 200, asset);
+    assert.strictEqual(res.headers['content-type'], 'image/svg+xml', asset);
+  }
 });
 
 test('unknown path returns 404', async () => {

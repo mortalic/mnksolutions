@@ -3,58 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MNK Solutions LLC: software for coaches and teams.">
+  <meta name="description" content="MNK Solutions LLC makes Turf Wire, the free agent marketplace for indoor soccer.">
   <title>MNK Solutions LLC</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="orange-slice.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#1b3a6b">
 </head>
-<body>
+<body class="wide">
 
-  <header>
-    <nav>
-      <span class="logo">MNK Solutions</span>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="privacy.html">Privacy</a></li>
-        <li><a href="account-deletion.html">Account Deletion</a></li>
-      </ul>
+  <header class="site">
+    <a class="wordmark" href="index.html">MNK Solutions</a>
+    <nav aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="account-deletion.html">Account deletion</a>
+      <a href="https://turfwire.app">Turf Wire</a>
     </nav>
   </header>
 
   <main>
-    <div class="hero">
-      <h1>Software for <em>coaches</em> and&nbsp;teams</h1>
-      <p>We build small, reliable tools that help coaching staffs run training and keep an eye on player wellness. Less admin, more time on the field.</p>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">MNK Solutions LLC</p>
+        <h1>Software for players and teams.</h1>
+        <p class="lede">We make Turf Wire, the free agent marketplace for indoor soccer. Managers post open spots, players claim them, the game happens.</p>
+        <p class="muted">Free for every player and team. Built in Oregon by people who play.</p>
+        <p><a class="button" href="https://turfwire.app">Open Turf Wire</a></p>
+      </div>
+      <img class="hero-art" src="landing-hero.svg" width="560" height="380" alt="Open spots on the board as tickets: a keeper at 7:10 and two subs later.">
+    </section>
+
+    <nav class="paths" aria-label="Pick your side">
+      <a class="path" href="https://turfwire.app/managers">
+        <img src="path-manager.svg" width="320" height="200" alt="">
+        <span class="path-title">I run a team</span>
+        <span class="path-line">Post an open spot in a minute and pick who plays.</span>
+      </a>
+      <a class="path" href="https://turfwire.app/players">
+        <img src="path-player.svg" width="320" height="200" alt="">
+        <span class="path-title">I want to play</span>
+        <span class="path-line">See who needs a player tonight and claim the spot.</span>
+      </a>
+      <a class="path" href="https://turfwire.app/facilities">
+        <img src="path-facility.svg" width="320" height="200" alt="">
+        <span class="path-title">I run a facility</span>
+        <span class="path-line">Post a whole side from the desk and watch it fill.</span>
+      </a>
+    </nav>
+
+    <div class="after-paths">
+      <section id="apps" class="card apps" aria-label="Turf Wire on your phone">
+        <h2>Turf Wire on your phone</h2>
+        <p class="store">
+          <a href="https://play.google.com/store/apps/details?id=app.turfwire"><img src="google-play-badge.png" alt="Get it on Google Play" width="171" height="66"></a>
+          <span>Now available for Android</span>
+        </p>
+        <p class="muted">Apple App Store coming soon</p>
+        <p class="muted small marks">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </section>
+
+      <section id="about">
+        <h2>About MNK Solutions</h2>
+        <p>MNK Solutions LLC is an independent software studio in Oregon. Turf Wire is what we make: a marketplace that helps players and managers field teams, with a roster, RSVPs and a calendar link for every team that uses it. No spreadsheet, no forty text messages.</p>
+        <p>Who builds it, and the tip jar that keeps the lights on, are on <a href="https://turfwire.app/about">turfwire.app/about</a>.</p>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Get in touch</h2>
+        <p>About Turf Wire, your account or a game: <a href="mailto:support@turfwire.app">support@turfwire.app</a>. A person answers.</p>
+        <p>Everything else: <a href="mailto:contact@mnksolutions.dev">contact@mnksolutions.dev</a></p>
+      </section>
     </div>
-
-    <section id="about">
-      <h2>What we do</h2>
-      <p>MNK Solutions LLC is an independent software studio based in Oregon. We build apps for sports coaching and team management. They work offline first and keep your data private.</p>
-      <p><strong>Supertrainer</strong> is a tablet application for managing drills, tracking player wellness, and recording injury reports. Built for the sideline, not the server room.</p>
-      <p>Super Trainer is in open beta on Android and iOS. Join here:</p>
-      <div class="store-links">
-        <a href="https://play.google.com/apps/testing/dev.mnksolutions.supertrainer">Google Play open testing</a>
-        <a href="https://testflight.apple.com/join/ry4B6egF">TestFlight beta (iOS)</a>
-      </div>
-      <p><strong><a href="https://turfwire.app">Turf Wire</a></strong> is a free agent marketplace for indoor soccer. Managers post an open spot when they're short a player, free agents claim it, and the game happens. No spreadsheet, no forty text messages.</p>
-      <p>Turf Wire is on Android. Get the app:</p>
-      <div class="store-badges">
-        <a href="https://play.google.com/store/apps/details?id=app.turfwire"><img src="google-play-badge.png" alt="Get it on Google Play" width="181" height="70"></a>
-      </div>
-      <p class="trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
-    </section>
-
-    <section id="contact">
-      <h2>Get in touch</h2>
-      <div class="contact-card">
-        <p>General inquiries</p>
-        <p><a href="mailto:contact@mnksolutions.dev">contact@mnksolutions.dev</a></p>
-      </div>
-    </section>
   </main>
 
   <footer>
-    &copy; 2026 MNK Solutions LLC
+    &copy; 2026 MNK Solutions LLC &middot; <a href="https://turfwire.app/privacy">Turf Wire privacy</a> &middot; <a href="https://turfwire.app/terms">Terms</a>
   </footer>
 
 </body>

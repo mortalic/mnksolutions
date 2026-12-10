@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="A facility desk card showing a side four of seven filled">
+  <rect x="0" y="0" width="320" height="200" rx="20" fill="#1b3a6b"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="2" fill="none"><path d="M0 40 H320 M0 160 H320"/><rect x="118" y="40" width="84" height="120"/></g>
+  <rect x="40" y="46" width="240" height="108" rx="12" fill="#ffffff"/>
+  <rect x="40" y="46" width="240" height="26" rx="12" fill="#e6ebf3"/>
+  <rect x="40" y="60" width="240" height="12" fill="#e6ebf3"/>
+  <text x="56" y="63.5" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="9" font-weight="700" fill="#525d75" letter-spacing="1">FACILITY DESK</text>
+  <text x="264" y="63.5" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="9" font-weight="700" fill="#525d75" text-anchor="end" letter-spacing="1">THU 7:10</text>
+  <text x="56" y="98" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#152036">Coed 30+, Field 2</text>
+  <text x="264" y="98" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#152036" text-anchor="end">4/7 filled</text>
+  <g>
+    <circle cx="64" cy="128" r="9" fill="#1b3a6b"/>
+    <circle cx="90" cy="128" r="9" fill="#1b3a6b"/>
+    <circle cx="116" cy="128" r="9" fill="#1b3a6b"/>
+    <circle cx="142" cy="128" r="9" fill="#1b3a6b"/>
+    <circle cx="168" cy="128" r="9" fill="none" stroke="#7b869c" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="194" cy="128" r="9" fill="none" stroke="#7b869c" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="220" cy="128" r="9" fill="none" stroke="#7b869c" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+  <g transform="translate(262 128) scale(0.9)"><circle r="15" fill="#ffffff" stroke="#152036" stroke-width="1.6"/><path d="M0 -6 L5.7 -1.9 L3.5 4.9 H-3.5 L-5.7 -1.9 Z" fill="#152036"/><path d="M0 -6 V-14.5 M5.7 -1.9 L13.8 -4.5 M3.5 4.9 L8.5 11.8 M-3.5 4.9 L-8.5 11.8 M-5.7 -1.9 L-13.8 -4.5" stroke="#152036" stroke-width="1.4"/></g>
+  <path d="M40 176 q30 -6 60 0 t60 0 t60 0 t60 0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

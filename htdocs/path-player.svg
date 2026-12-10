@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="A ticket for tonight marked In, and a ball">
+  <rect x="0" y="0" width="320" height="200" rx="20" fill="#1b3a6b"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="2" fill="none"><path d="M0 150 H320"/><circle cx="160" cy="150" r="40"/></g>
+  <clipPath id="cp1"><path d="M35,40 H87 A9,9 0 0 0 105,40 H247 A9,9 0 0 0 256,49 V115 A9,9 0 0 0 247,124 H105 A9,9 0 0 0 87,124 H35 A9,9 0 0 0 26,115 V49 A9,9 0 0 0 35,40 Z"/></clipPath>
+  <path d="M35,40 H87 A9,9 0 0 0 105,40 H247 A9,9 0 0 0 256,49 V115 A9,9 0 0 0 247,124 H105 A9,9 0 0 0 87,124 H35 A9,9 0 0 0 26,115 V49 A9,9 0 0 0 35,40 Z" fill="#ffffff"/>
+  <rect x="26" y="40" width="70" height="84" fill="#e6ebf3" clip-path="url(#cp1)"/>
+  <path d="M35,40 H87 A9,9 0 0 0 105,40 H247 A9,9 0 0 0 256,49 V115 A9,9 0 0 0 247,124 H105 A9,9 0 0 0 87,124 H35 A9,9 0 0 0 26,115 V49 A9,9 0 0 0 35,40 Z" fill="none" stroke="#7b869c" stroke-width="1.5"/>
+  <line x1="96" y1="53" x2="96" y2="111" stroke="#7b869c" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="61.0" y="70.24" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#525d75" text-anchor="middle" letter-spacing="1">TONIGHT</text>
+  <text x="61.0" y="98.8" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19.9" font-weight="700" fill="#152036" text-anchor="middle">9:00</text>
+  <text x="111.2" y="75.28" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16.1" font-weight="700" fill="#152036">Sub</text>
+  <rect x="111.2" y="88.72" width="69.0" height="5.7" rx="2.8" fill="#7b869c" fill-opacity="0.45"/>
+  <rect x="183.8" y="69.65" width="57.0" height="24.7" rx="12.35" fill="#1b3a6b"/>
+  <text x="212.3" y="86.446" font-family="Public Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.4" font-weight="700" fill="#ffffff" text-anchor="middle">In</text>
+  <g transform="translate(266 150) scale(1.7333333333333334)"><circle r="15" fill="#ffffff" stroke="#152036" stroke-width="1.6"/><path d="M0 -6 L5.7 -1.9 L3.5 4.9 H-3.5 L-5.7 -1.9 Z" fill="#152036"/><path d="M0 -6 V-14.5 M5.7 -1.9 L13.8 -4.5 M3.5 4.9 L8.5 11.8 M-3.5 4.9 L-8.5 11.8 M-5.7 -1.9 L-13.8 -4.5" stroke="#152036" stroke-width="1.4"/></g>
+  <path d="M214 170 q14 -2 22 -10 M204 184 q20 -2 32 -14" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </svg>
