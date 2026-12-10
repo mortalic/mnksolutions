@@ -27,7 +27,7 @@ function get(rawPath) {
       (res) => {
         let body = '';
         res.on('data', (c) => (body += c));
-        res.on('end', () => resolve({ status: res.statusCode, body }));
+        res.on('end', () => resolve({ status: res.statusCode, headers: res.headers, body }));
       }
     );
     req.on('error', reject);
@@ -72,6 +72,21 @@ test('malformed percent-encoding returns 400 and does NOT crash the server', asy
   // The whole point: after the bad requests, the process is still serving.
   const still = await get('/privacy.html');
   assert.strictEqual(still.status, 200, 'server should still be alive after malformed requests');
+});
+
+test('serves the Google Play badge as a PNG', async () => {
+  // The badge went on the home page on 2026-12-09 behind the Turf Wire
+  // Android app's Play listing. A wrong type and the browser shows nothing.
+  const res = await get('/google-play-badge.png');
+  assert.strictEqual(res.status, 200);
+  assert.strictEqual(res.headers['content-type'], 'image/png');
+});
+
+test('the home page links the Turf Wire Android app behind the badge', async () => {
+  const res = await get('/');
+  assert.strictEqual(res.status, 200);
+  assert.match(res.body, /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.turfwire"/);
+  assert.match(res.body, /<img src="google-play-badge\.png" alt="Get it on Google Play"/);
 });
 
 test('unknown path returns 404', async () => {

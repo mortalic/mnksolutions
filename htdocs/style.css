@@ -162,6 +162,26 @@ section p {
   color: var(--accent);
 }
 
+/* ── Store badges (Google's own artwork, shown as supplied) ── */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.store-badges img {
+  display: block;
+  height: 70px;
+  width: auto;
+}
+
+.trademark {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
 /* ── Contact card ── */
 .contact-card {
   background: var(--bg-card);
