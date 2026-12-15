@@ -82,12 +82,25 @@ test('serves the Google Play badge as a PNG', async () => {
   assert.strictEqual(res.headers['content-type'], 'image/png');
 });
 
-test('the home page links the Turf Wire Android app behind the badge', async () => {
+test('serves the App Store badge as an SVG', async () => {
+  // Apple's badge went on the home page on 2026-12-15, the day the iPhone
+  // app's listing went public.
+  const res = await get('/app-store-badge.svg');
+  assert.strictEqual(res.status, 200);
+  assert.strictEqual(res.headers['content-type'], 'image/svg+xml');
+  assert.match(res.body, /Download_on_the_App_Store_Badge/);
+});
+
+test('the home page links both Turf Wire apps, each behind its store\'s badge', async () => {
   const res = await get('/');
   assert.strictEqual(res.status, 200);
-  assert.match(res.body, /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.turfwire"/);
-  assert.match(res.body, /<img src="google-play-badge\.png" alt="Get it on Google Play"/);
-  assert.match(res.body, /Apple App Store coming soon/);
+  assert.match(res.body, /<a href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.turfwire"><img class="play" src="google-play-badge\.png" alt="Get it on Google Play"/);
+  assert.match(res.body, /<a href="https:\/\/apps\.apple\.com\/us\/app\/turf-wire\/id6825961387"><img class="apple" src="app-store-badge\.svg" alt="Download on the App Store"/);
+  assert.match(res.body, /Now available for iPhone/);
+  assert.doesNotMatch(res.body, /coming soon/i);
+  // Both stores' badge guidelines ask for their trademark line on the page.
+  assert.match(res.body, /trademarks of Google LLC/);
+  assert.match(res.body, /App Store is a service mark of Apple Inc\./);
 });
 
 test('the site is about Turf Wire; Supertrainer was pulled on 2026-12-10', async () => {
