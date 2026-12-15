@@ -162,10 +162,16 @@ a.path .path-title { font-size: 1.25rem; font-weight: 700; padding: 0 0.35rem; }
 a.path .path-title::after { content: "\00a0\203a"; color: var(--primary); }
 a.path .path-line { color: var(--muted); padding: 0 0.35rem; }
 
-/* Google's badge PNG carries its own clear space around the badge, so the
-   negative margins pull that space back in beside the words. */
+/* A store's own badge beside each line. Google's badge PNG carries its own
+   clear space around the badge, so the negative margins pull that space back
+   in beside the words. Apple's SVG has none, so it sits at the height the
+   Play badge shows at, in a box as wide, and the two lines of words start
+   at the same place. */
 .card.apps p.store { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 0.5rem; }
-.card.apps p.store img { display: block; height: 66px; width: auto; margin: -11px -10px; }
+.card.apps p.store a { flex: 0 0 151px; }
+.card.apps p.store img { display: block; width: auto; }
+.card.apps img.play { height: 66px; margin: -11px -10px; }
+.card.apps img.apple { height: 44px; }
 .card.apps p.marks { margin: 0.5rem 0 0; }
 
 /* ── The policy pages ── */
